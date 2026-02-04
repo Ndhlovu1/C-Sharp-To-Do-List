@@ -1,0 +1,14 @@
+/home/phoenix/Documents/Vivre/ToDoList/ToDoList/bin/Debug/net8.0/ToDoList
+/home/phoenix/Documents/Vivre/ToDoList/ToDoList/bin/Debug/net8.0/ToDoList.deps.json
+/home/phoenix/Documents/Vivre/ToDoList/ToDoList/bin/Debug/net8.0/ToDoList.runtimeconfig.json
+/home/phoenix/Documents/Vivre/ToDoList/ToDoList/bin/Debug/net8.0/ToDoList.dll
+/home/phoenix/Documents/Vivre/ToDoList/ToDoList/bin/Debug/net8.0/ToDoList.pdb
+/home/phoenix/Documents/Vivre/ToDoList/ToDoList/obj/Debug/net8.0/ToDoList.GeneratedMSBuildEditorConfig.editorconfig
+/home/phoenix/Documents/Vivre/ToDoList/ToDoList/obj/Debug/net8.0/ToDoList.AssemblyInfoInputs.cache
+/home/phoenix/Documents/Vivre/ToDoList/ToDoList/obj/Debug/net8.0/ToDoList.AssemblyInfo.cs
+/home/phoenix/Documents/Vivre/ToDoList/ToDoList/obj/Debug/net8.0/ToDoList.csproj.CoreCompileInputs.cache
+/home/phoenix/Documents/Vivre/ToDoList/ToDoList/obj/Debug/net8.0/ToDoList.dll
+/home/phoenix/Documents/Vivre/ToDoList/ToDoList/obj/Debug/net8.0/refint/ToDoList.dll
+/home/phoenix/Documents/Vivre/ToDoList/ToDoList/obj/Debug/net8.0/ToDoList.pdb
+/home/phoenix/Documents/Vivre/ToDoList/ToDoList/obj/Debug/net8.0/ToDoList.genruntimeconfig.cache
+/home/phoenix/Documents/Vivre/ToDoList/ToDoList/obj/Debug/net8.0/ref/ToDoList.dll
